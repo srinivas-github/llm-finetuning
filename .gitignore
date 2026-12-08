@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Hugging Face caches
+.cache/
+.huggingface/
+**/.cache/
+
+# Model weights and checkpoints
+models/*
+!models/.gitkeep
+checkpoint-*/
+
+# Training outputs and logs
+outputs/*
+!outputs/.gitkeep
+*.log
+
+# IDE
+.vscode/
+.idea/
